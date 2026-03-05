@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sentiment Analysis</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Sentiment Analysis</h1>
+      <p>Enter text below to analyze its sentiment using a RoBERTa model.</p>
+      <div class="input-container">
+        <textarea id="text-input" placeholder="How are you feeling?"></textarea>
+        <button id="analyze-button">Analyze</button>
+      </div>
+      <div id="result-container" class="hidden">
+        <p>Sentiment: <span id="sentiment-result"></span></p>
+        <p>Confidence: <span id="confidence-result"></span></p>
+      </div>
+      <div id="loading" class="hidden">
+        <p>Analyzing... (this may take a few seconds)</p>
+      </div>
+      <div id="error" class="hidden">
+        <p id="error-message"></p>
+      </div>
+    </main>
+
+    <script type="module" src="index.js"></script>
+  </body>
+</html>
